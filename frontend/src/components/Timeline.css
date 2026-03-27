@@ -1,0 +1,9 @@
+.timeline {
+  padding: 20px;
+  animation: fadeInUp 0.5s ease 0.3s both;
+}
+.timeline svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}

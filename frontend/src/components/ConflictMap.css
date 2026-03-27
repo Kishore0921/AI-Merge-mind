@@ -1,0 +1,16 @@
+.conflict-map {
+  padding: 20px;
+  animation: fadeInUp 0.5s ease 0.2s both;
+  overflow: hidden;
+}
+.conflict-map svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.conflict-map-empty {
+  padding: 40px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}

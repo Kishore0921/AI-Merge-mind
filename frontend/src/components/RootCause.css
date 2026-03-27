@@ -1,0 +1,45 @@
+.root-cause {
+  padding: 20px;
+  animation: fadeInUp 0.5s ease 0.25s both;
+}
+.rc-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: var(--accent-primary);
+}
+.rc-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.rc-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.rc-card {
+  padding: 12px 14px;
+  background: var(--bg-glass);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--accent-secondary);
+  animation: fadeInUp 0.4s ease both;
+}
+.rc-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.rc-file {
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  color: var(--accent-primary);
+}
+.rc-text {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}

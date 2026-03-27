@@ -1,0 +1,98 @@
+.dashboard {
+  flex: 1;
+  padding: 24px;
+}
+.dashboard-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Summary Bar ── */
+.summary-bar {
+  padding: 20px 24px;
+  animation: fadeInUp 0.5s ease both;
+}
+.summary-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+.summary-stats {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.stat-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--accent-primary);
+  font-family: var(--font-mono);
+}
+.stat-label {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ── Grid Layouts ── */
+.dash-grid-top {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+/* ── Error Card ── */
+.error-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border-left: 3px solid var(--risk-critical);
+}
+.error-icon { font-size: 1.5rem; }
+.error-card h4 {
+  font-size: 0.9rem;
+  color: var(--risk-critical);
+  margin-bottom: 4px;
+}
+.error-card p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+/* ── Empty State ── */
+.empty-state {
+  text-align: center;
+  padding: 80px 20px;
+}
+.empty-icon {
+  margin-bottom: 20px;
+}
+.empty-state h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.empty-state p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .dashboard { padding: 12px; }
+  .dash-grid-top { grid-template-columns: 1fr; }
+  .summary-stats { gap: 16px; }
+}
